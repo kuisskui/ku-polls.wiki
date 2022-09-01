@@ -1,18 +1,3 @@
-
-> Why Care About a Vision Statement?
->
-> *"If you don't know where you want to go,    
-> then any road will take you there."*    
->
-> A Vision Statement is an important part of a project.
-> A Vision should unify everyone's understanding of the purpose
-> of the project, who is affected, and what the intended outcome is.    
->
-> Many projects favor a short vision statement using
-> a template such as [this one](https://www.atlascode.com/blog/creating-a-software-product-vision-statement/).
-> Others write a detailed Vision that is several pages long. [Advantis](https://www.edvantis.com/blog/project-vision-in-software-development/) has good suggestions on how to create a software project vision.
-
-
 ## Background
 
 KU staff and students often want to conduct polls or surveys
