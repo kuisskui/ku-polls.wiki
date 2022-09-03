@@ -34,6 +34,11 @@ All tasks should be recorded on [Project Board for Iteration 1](https://github.c
 8. Add at least 2 interesting questions to the application, and delete the stupid "What's up?" question.
    - No trivial or boring questions like "*What's your favorite color?*", "*What is today?*".
 
+## Milestones
+
+1. Application displays a list of active polls and allows voting on each poll.
+2. Application shows total "votes" for each choice in a poll. Results are persistent across restart.
+
 ## Evaluation Criteria
 
 1. Application runs, displays list of current poll questions.
