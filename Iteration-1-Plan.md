@@ -50,4 +50,4 @@ selected poll question.  Results persist across restarts of the application.
 
 ## Retrospective Summary
 
-Because of the started project phrase, if you fail initialize the project, do not forget to create an new branch (do not work in main branch)
+Because of the started project phrase, if you fail initialize the project, do not forget to create an new branch. (do not work in main branch)
