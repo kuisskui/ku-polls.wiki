@@ -15,12 +15,13 @@ Another objective is to externalize configuration data for security and portabil
 
 ## Tasks
 
-All tasks should be recorded on [Project Board for Iteration 1](https://github.com/users/kuisskui/projects/3/views/1?filterQuery=iteration%3A1).
-
 1. Create a task board on Github for this iteration, and enter tasks.
 2. Create an “Iteration 2” task board and define tasks.
 3. Create an iteration2 branch for your work.
-4. 
+4. Create end date for question.
+5. Do redirection page.
+6. Do allowed to view results without voting.
+7. Improve the voting results page.
 
 ## Milestones
 
