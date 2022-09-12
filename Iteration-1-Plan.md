@@ -50,6 +50,4 @@ selected poll question.  Results persist across restarts of the application.
 
 ## Retrospective Summary
 
-> Review your work and what you learned about applying a process and/or technology.
->
-> Summarize what you learned here. This is a reminder to yourself and an aid to other students.
+Because of the started project phrase, if you fail initialize the project, do not forget to create an new branch (do not work in main branch)
