@@ -2,8 +2,6 @@
 
 The objective of this iteration is to improve the navigation and page layout, add an end date for a poll, and add some useful methods so that views can query a poll using methods instead of testing attributes directly.
 
-Another objective is to externalize configuration data for security and portability.
-
 ## Features
 
 1. Display a page showing improved navigation and page layout.
