@@ -15,13 +15,13 @@ Another objective is to externalize configuration data for security and portabil
 
 ## Tasks
 
-1. Create a task board on Github for this iteration, and enter tasks.
-2. Create an “Iteration 2” task board and define tasks.
-3. Create an iteration2 branch for your work.
-4. Create end date for question.
-5. Do redirection page.
-6. Do allowed to view results without voting.
-7. Improve the voting results page.
+1. Create an “Iteration 2” task board and define tasks.
+2. Create an iteration2 branch for your work.
+3. Create end date for question.
+4. Do redirection page.
+5. Do allowed to view results without voting.
+6. Improve the voting results page.
+7. Merge branch.
 
 ## Milestones
 
