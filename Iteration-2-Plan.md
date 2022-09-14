@@ -14,12 +14,13 @@ The objective of this iteration is to improve the navigation and page layout, ad
 ## Tasks
 
 1. Create an “Iteration 2” task board and define tasks.
-2. Create an iteration2 branch for your work.
-3. Create end date for question.
-4. Do redirection page.
-5. Do allowed to view results without voting.
-6. Improve the voting results page.
-7. Merge branch.
+2. Add Iteration 2 tasks to your Project and convert task to “Issues”.
+3. Create an iteration2 branch for your work.
+4. Create end date for question.
+5. Do redirection page.
+6. Do allowed to view results without voting.
+7. Improve the voting results page.
+8. Merge branch.
 
 ## Milestones
 
