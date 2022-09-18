@@ -26,4 +26,4 @@ Add user authentication and allow each user only 1 vote per poll.
 
 ## Evaluation Criteria
 
-1. The voted radio changes dynamicaly when the according user's vote
+1. Each user can vote and change freely and the vote must be right according to user
