@@ -1,28 +1,21 @@
 ## Goal
 
-Add user authentication and allow each user only 1 vote per poll.
+The objective of this iteration is to produce an app that others can install and run. After Iteration 3, KU Polls has useful functionality, even though not everything in the Vision Statement has been implemented.
 
 ## Features
 
-1. Only an authenticated user can submit a vote
-2. Anyone can view the list of polls or poll results (same as before)
-3. A user can change his vote on a poll during the voting period, and his new vote replaces his old vote.
-4. A user can change his vote only during a poll’s voting period.
-5. If a user selects a poll he already voted for, the list of choices shows which choice he/she previously selected. For example, a radio button is pre-selected for his previous vote.
+1. User can dowload the files following the steps and runserver.
 
 ## Tasks
 
-1. Create an “Iteration 3” task board and define tasks.
-2. Add Iteration 3 tasks to your Project and convert task to “Issues”.
-3. Create an iteration3 branch for your work.
-4. Create Authorization for the application.
-5. Create login and logout page.
-6. Revise the model for only one vote for one user and can change it before end date.
+1. Create an “Iteration 4” task board and define tasks.
+2. Add Iteration 4 tasks to your Project and convert task to “Issues”.
+3. Create an iteration4 branch for your work.
+4. When finished, open PR and merge into main.
 
 ## Milestones
 
-1. Only an authenticated user can vote.
-2. User can vote for an only one vote for one question and can change the vote later before end date.
+1. User able to install and run the web application following the given step.
 
 ## Evaluation Criteria
 
